@@ -1,0 +1,245 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav{
+    background-color: black;
+    height:5rem;
+    width:100vw;
+}
+.nav h2{
+    color:chocolate;
+    padding-left: 7rem;
+    padding-top: 1rem;
+}
+.links ul{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 7rem;
+    list-style: none;
+    gap:2rem;
+}
+.links ul li a{
+    color:white;
+    text-decoration: none;
+}
+.links ul li a:hover{
+    color:chocolate;
+}
+.img{
+    position: relative;
+}
+.box{
+    /* border: 1px solid red; */
+    width:30rem;
+    height:10rem;
+    position:absolute;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    top:35rem;
+    left:32rem;
+    background-color: rgba(7, 7, 7, 0.644);
+    border-radius: 1rem;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+ 
+    animation-name:rakesh ;
+    animation-duration: 2s;
+    animation-timing-function:linear ;
+    animation-delay: 0s;
+    animation-iteration-count:1;
+    animation-direction: normal;
+    animation-fill-mode:forwards ;
+
+
+
+}
+@keyframes rakesh{
+    from{
+        opacity: 0;
+        transform:translateY(-0px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(-22rem);
+    }
+}
+
+
+
+
+
+
+
+.box h1{
+    color: white;
+    padding-top:1.5rem;
+    /* text-shadow: 0 0 5px rgb(226, 43, 95) ; */
+}
+.box p{
+    color: white;
+    padding-top:1rem;
+}
+.img img{
+    width:100vw;
+    height: 100vh;
+}
+.about{
+    width:100vw;
+    height: 30vh;
+    background-color:aliceblue;
+    text-align: center;
+    padding:4rem;
+}
+.about p{
+    margin:1.5rem;
+}
+.dishes{
+    width:100vw;
+    height: 70vh;
+    /* border:1px solid blue; */
+}
+.dishes h2{
+    text-align: center;
+    padding-top: 4rem;
+    padding-bottom: 3rem;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+
+}
+.pizza{
+    width:20rem;
+    height: 19rem;
+    /* border:1px solid red */
+    border-radius:1rem;
+    overflow: hidden;
+    box-shadow: 0 0 10px;
+    /* transform: rotate(40deg); */
+    transition: all 0.5s;
+}
+.pizza img{
+    width:20rem;
+    height:15rem;
+}
+.burger{
+    width:20rem;
+    height:19rem;
+    /* border:1px solid red; */
+    border-radius: 1rem;
+    box-shadow: 0 0 10px;
+    overflow: hidden;
+    transition: all 0.5s;
+}
+.burger img{
+    width:20rem;
+    height:15rem;
+}
+.steak{
+    width:20rem;
+    height:19rem;
+    /* border:1px solid red; */
+    border-radius: 1rem;
+    box-shadow: 0 0 10px;
+    overflow: hidden;
+    transition: all 0.5s;
+}
+.steak img{
+    width:20rem;
+    height:15rem;
+}
+.pizza h4{
+    text-align: center;
+    padding-top:0.6rem;
+    padding-bottom: 0.3rem;
+}
+.burger h4{
+    text-align: center;
+    padding-top:0.6rem;
+    padding-bottom: 0.3rem;
+}
+.steak h4{
+    text-align: center;
+    padding-top:0.6rem;
+    padding-bottom: 0.3rem;
+}
+.pizza p{
+    text-align: center;
+    color:chocolate;
+    font-weight: bolder;
+}
+.burger p{
+    text-align: center;
+    color:chocolate;
+    font-weight: bolder;
+}
+.steak p{
+    text-align: center;
+    color:chocolate;
+    font-weight: bolder;
+}
+.pizza:hover{
+    transform:rotate(45deg);
+    /* transform: translateY(1rem); */
+}
+.burger:hover{
+    transform:rotate(45deg); 
+}
+.steak:hover{
+    transform:rotate(45deg);
+}
+/* -----contact--------- */
+
+.contact{
+    width:100vw;
+    height:80vh;
+    /* border:2px solid red; */
+    background-color:aliceblue;
+    text-align: center;
+}
+.contact h2{
+    padding-top:7rem;
+    padding-bottom: 2rem;
+}
+.contact input{
+    margin:0.5rem;
+    padding:0.5rem 1rem;
+    border:none;
+    border-radius: 0.5rem;
+    width:40rem
+}
+button{
+    padding:0.5rem 2rem;
+    border:none;
+    border-radius:0.5rem;
+    background-color: chocolate;
+    color:white;
+    margin-top:1rem;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(251, 137, 56);
+    /* transform:translate(2rem); */
+    transform:scale(1.01);
+}
+#massage{
+    padding:1.5rem 1rem;
+}
+.footer{
+    width:100vw;
+    height:20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color:white;
+    text-align: center;
+}

@@ -1,0 +1,40 @@
+@media screen and (max-width:426px){
+    body{
+        width:100%;
+        height:auto;
+        background-color: red;
+    }
+    .nav{
+        width: fit-content;
+    }
+
+    .img img{
+        width:fit-content;
+    }
+
+}
+/* ========================= */
+@media screen and (max-width:1025px){
+    .img .box{
+        left:15rem;
+    }
+    .dishes .cards{
+        padding:0px 1rem;
+    }
+    .contact{
+       height:100vh;
+       padding-top:3rem;
+    }
+}
+/* ========================== */
+@media screen and (max-width:769px){
+    body{
+        width:100%;
+    }
+    .img .box{
+        left:10rem;
+    }
+    .about{
+        padding-top:1rem;
+    }
+}
